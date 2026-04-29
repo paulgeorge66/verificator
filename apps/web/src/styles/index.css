@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(125, 211, 252, 0.34), transparent 34%),
+    radial-gradient(circle at top right, rgba(167, 243, 208, 0.28), transparent 28%),
+    linear-gradient(180deg, #f7fbff 0%, #eef6fb 52%, #e8f1f8 100%);
+  color: #163047;
+}
+
+#root {
+  background: transparent;
+}
+
+.verificator-shell {
+  position: relative;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.62), rgba(240, 248, 255, 0.72)),
+    radial-gradient(circle at top left, rgba(103, 232, 249, 0.2), transparent 24%);
+}
+
+.verificator-shell::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.45), transparent 36%),
+    repeating-linear-gradient(
+      135deg,
+      rgba(148, 163, 184, 0.04) 0,
+      rgba(148, 163, 184, 0.04) 1px,
+      transparent 1px,
+      transparent 18px
+    );
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.95), rgba(0, 0, 0, 0.7));
+}
+
+.verificator-shell > * {
+  position: relative;
+  z-index: 1;
+}
+
+.toolbar-surface input::placeholder {
+  color: #7b8ca0;
+}
+
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(125, 156, 182, 0.8) transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgba(125, 156, 182, 0.85), rgba(164, 194, 215, 0.9));
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, rgba(88, 129, 166, 0.92), rgba(139, 184, 210, 0.95));
+}

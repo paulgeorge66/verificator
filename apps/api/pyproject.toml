@@ -1,0 +1,22 @@
+[project]
+name = "verificator-api"
+version = "0.1.0"
+description = "Verificator backend API"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = [
+  "fastapi>=0.135.0",
+  "uvicorn>=0.34.0",
+  "pydantic>=2.10.0",
+  "pydantic-settings>=2.9.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.4.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

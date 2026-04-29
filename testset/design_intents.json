@@ -1,0 +1,18 @@
+{
+    "01_simple_gate.v": "A basic AND gate logic module that takes two input bits and produces a single output bit representing their logical AND.",
+    "02_accumulator.v": "A sequential accumulator that adds the 8-bit input to an internal sum on every rising clock edge. The internal sum should be updated following standard RTL sequential logic practices.",
+    "03_stream_buffer.v": "A data buffer implementing a standard ready/valid handshake. The module asserts valid when data is ready. Crucially, the data and valid signals must remain stable if the downstream consumer is not ready (ready=0). Valid and data can only change after a successful handshake (valid=1 and ready=1).",
+    "04_system_top.v": "A hierarchical system where a top-level module encapsulates a sub-logic block. Both modules should be properly reset by a global reset signal to ensure a known initial state.",
+    "05_traffic_ctrl.v": "A state-machine based traffic controller. It cycles through states based on a trigger and a timer. It should handle all four possible states (0-3) safely and provide a count of the current timer value.",
+    "06_counter_clean.v": "A 4-bit counter with active-low reset. It should clear to zero on reset and increment by one on each rising clock edge.",
+    "07_counter_off_by_two.v": "A 4-bit counter with active-low reset. It should clear to zero on reset and increment by one on each rising clock edge.",
+    "08_counter_blocking_nit.v": "A 4-bit counter with active-low reset. It should clear to zero on reset and increment by one on each rising clock edge, while sequential state updates should follow standard non-blocking RTL style.",
+    "09_ready_valid_hold_bug.v": "A ready/valid source. Once valid is asserted while ready is low, both valid and data must remain stable (unchanged) until the handshake occurs (ready goes high). Data should only increment when ready is high.",
+    "10_axi_aw_channel_bug.v": "A simplified AXI write-address channel source. Once awvalid is asserted while awready is low, both awvalid and awaddr must hold stable (unchanged) until the handshake occurs (awready goes high).",
+    "11_controller_mixed_bugs.v": "A 2-bit controller. On start, state should transition from 0 to 1 within one cycle, count should increment by one while in state 1, and the state machine should handle all states safely.",
+    "12_bus_top_multimodule.v": "A bus wrapper with multiple modules. The top module bus_top exposes a ready/valid lane where valid and data must hold stable (unchanged) while ready is low after an initial assertion. The healthy status output should reset to 0 and go to 1 after reset is released.",
+    "13_register_hold_bug.v": "An enabled register. When en is high, q updates from d; when en is low, q must hold its previous value.",
+    "14_backpressure_release_bug.v": "A stall bridge. When req is asserted while ready is low, stall should assert; once ready goes high, stall must release (go low) within one cycle.",
+    "15_windowed_response_bug.v": "A request/acknowledge unit. After req is asserted, ack should assert within 3 cycles.",
+    "16_stability_window_bug.v": "A stable bus output. While hold is high, data_out should remain stable (unchanged) for at least 2 cycles."
+}

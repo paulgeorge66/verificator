@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+
+# Runtime artifacts
+.runs/
+apps/api/.runs/
+apps/api/tests/.runs/
+apps/api/runs.db
+.releases/
+task_plan.md
+findings.md
+progress.md
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+apps/api/.env
+apps/api/.env.*
+!apps/api/.env.example
+
+# Reference-only imports
+1/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+server_log.txt
